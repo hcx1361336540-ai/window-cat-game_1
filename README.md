@@ -17,8 +17,7 @@
 
 1. 打开微信开发者工具。
 2. 选择「小游戏」项目。
-3. 导入目录：`G:\game_project\project1\game3`
-4. AppID 可先使用测试号，或替换 `project.config.json` 里的 `appid`。
+3. AppID 可先使用测试号，或替换 `project.config.json` 里的 `appid`。
 
 ## 主要文件
 
